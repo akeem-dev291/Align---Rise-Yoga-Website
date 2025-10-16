@@ -1,0 +1,158 @@
+:root {
+  --primary-bg-color: #ffa500;
+  --color-one: #000;
+  --color-two: #ddd;
+  --color-three: #fff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  box-sizing: border-box;
+}
+
+.hero {
+  background-image: url(/images/🏡💪\ Transforme\ Sua\ Casa\ em\ um\ Estúdio\ de\ Pilates!\ 💪🏡.jpeg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100vw;
+  height: 110vh;
+}
+
+/* ================== */
+/* Login button */
+/* ================== */
+
+.nav-container {
+  display: flex;
+  justify-content: right;
+  align-items: center;
+  width: 100%;
+  height: 70px;
+}
+
+.nav-container .nav-btn {
+  width: 180px;
+  height: 40px;
+  background-color: var(--color-one);
+  border: none;
+  border-radius: 10px;
+  padding: 10px;
+  color: var(--color-three);
+  cursor: pointer;
+  margin-right: 50px;
+}
+
+.nav-btn a {
+  text-decoration: none;
+  color: var(--color-three);
+}
+.nav-btn:hover {
+  background-color: var(--primary-bg-color);
+  color: var(--color-one);
+}
+
+/* ============================ */
+/* Sign up container */
+/* ============================ */
+
+.signup {
+  display: flex;
+  align-items: center;
+  margin: auto;
+  width: 1000px;
+  gap: 70px;
+  background-color: rgba(255, 255, 255, 0.7);
+  border-radius: 20px;
+  box-shadow: 0px 8px 12px rgba(0, 0, 0, 0.2);
+  -webkit-backdrop-filter: blur(15px);
+  backdrop-filter: blur(15px);
+}
+
+.form-container {
+  padding: 20px;
+  background-color: #f2f2f2;
+  border-radius: 20px;
+  margin-right: 40px;
+}
+.form-item {
+  margin: 10px 0px;
+}
+
+.form-item label {
+  font-size: 0.9rem;
+  font-weight: 400;
+}
+
+.form-container input {
+  display: block;
+  padding: 12px;
+  width: 300px;
+  border: none;
+  outline: none;
+  border-radius: 5px;
+  margin-top: 4px;
+}
+
+.form-container p {
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-align: center;
+  color: var(--color-one);
+  padding: 0px 0px 10px 0px;
+}
+
+.form-container #google-btn {
+  font-size: 0.8rem;
+  border: 2px solid blue;
+  border-radius: 10px;
+  padding: 10px;
+  text-decoration: none;
+  cursor: pointer;
+  width: 170px;
+  margin: auto;
+  justify-content: center;
+  display: flex;
+  color: #0000ff;
+}
+
+.form-container button {
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+  margin: auto;
+  width: 200px;
+  background-color: var(--primary-bg-color);
+  color: var(--color-three);
+  border: none;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.form-container button:hover {
+  background-color: var(--color-one);
+  color: var(--color-three);
+}
+
+#signup {
+  font-size: 0.8rem;
+  display: flex;
+  text-align: center;
+  color: var(--color-three);
+  text-decoration: none;
+  justify-content: center;
+}
+
+#signup span {
+  color: var(--primary-bg-color);
+  font-weight: 600;
+}
+
+.signup img {
+  width: 550px;
+  height: 525px;
+  border-radius: 20px;
+  margin: 4px 0px 0px 4px;
+}
